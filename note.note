@@ -1,0 +1,14 @@
+1.npm i -g nodemon  = nodemon (সংক্ষেপে Node Monitor) হলো Node.js ভিত্তিক অ্যাপ্লিকেশনগুলির দ্রুত বিকাশে সাহায্য করার জন্য একটি ইউটিলিটি টুল। 
+
+2.nodemon index.js = কমান্ডটি আপনার index.js ফাইলটি এক্সিকিউট করে এবং একই সাথে এটি আপনার কোডে কোনো পরিবর্তন হলে স্বয়ংক্রিয়ভাবে অ্যাপ্লিকেশনটি রিস্টার্ট করার জন্য মনিটর করতে থাকে।AUTO RESTARD \
+3.npm init 
+4.   cd .. = changle directory
+
+
+5.Types of module
+
+ > Core module
+ >Third party module  or External package or External module
+ >Custom module
+
+ 

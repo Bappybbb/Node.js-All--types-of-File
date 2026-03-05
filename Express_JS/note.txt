@@ -1,0 +1,20 @@
+> npm init -y
+>npm install express
+>npm list express  = for check that download
+
+>npm install --save-dev nodemon    or
+>npm i nodemon -g
+
+>nodemon index.js  or best version
+>npx nodemon index.js
+
+>>Express.js is a npm package
+>express.js is a framework(means express.js flow wise kaj korbe)
+flow first require
+     then  app.use setup
+     then  routes create
+     then listen 
+ so, express.js manages everything from receiving the request and giving the respons
+
+ //routes creates(domain er pore a ja thake setai routes)
+ // www.google.com/home ,  here "/home" is routes

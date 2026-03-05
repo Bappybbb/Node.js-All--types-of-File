@@ -1,0 +1,6 @@
+  npm create vite@latest
+
+  //react er through axios enstall korte habe
+npm i axios  //Axios হলো একটি Promise-based HTTP client
+🔹 Basic GET request
+import axios from "axios";

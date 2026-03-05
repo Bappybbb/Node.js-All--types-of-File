@@ -1,0 +1,9 @@
+npm init -y
+  "type": "module"   korbo   
+
+  npm i express nodemon 
+npm i cors // ekta npm package
+
+npm i exios  //Axios হলো একটি Promise-based HTTP client
+🔹 Basic GET request
+import axios from "axios";

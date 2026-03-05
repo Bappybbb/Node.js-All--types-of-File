@@ -1,0 +1,15 @@
+>initialize a  projexts with npm
+>express install
+
+
+dynamic routing
+ >how to get data comig from frontend and backend route
+
+ setting up parsers for from
+ seting up ejs for ejs pages
+    >install ejs from npm
+    =npm i ejs
+ setting up public static files
+ 
+
+  js dynamic part here <%= %> this method we  use to dynamic ejs,equal means some assign

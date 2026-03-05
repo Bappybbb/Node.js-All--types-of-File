@@ -1,0 +1,20 @@
+>create index.js file
+>npm init -y
+>npm i express
+>npm i -g nodemon
+>npx nodemon index.js
+
+and then file create like public ,views
+under public create folder like images,javasrcipt,stylesheets
+and under views create file like index.ejs
+
+
+path , alada kore install kora lagbe na 👍Just import/require korlei hobe.path Node.js-er built-in core module. Eta Node runtime er sathei thake — npm theke ashe na.
+সঠিক Order (Very Important)
+Express-এ সব configuration আগে, তারপর routes, তারপর listen()।
+project/
+│
+├── app.js
+├── views/
+│   └── index.ejs
+├── public/

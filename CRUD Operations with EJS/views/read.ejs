@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Users</title>
+
+  <!-- Custom CSS (optional) -->
+  <link rel="stylesheet" href="/stylesheets/style.css" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+  <div class="w-full min-h-screen bg-zinc-900 p-10 text-white">
+
+    <a href="/"  class="mt-3 text-blue-700">Back to Home</a>
+    <h1 class="text-3xl tracking-tight mb-6">All Users</h1>
+
+    <!-- Users Grid -->
+    <div class="users grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+      <!-- Card 1 -->
+      <div class="bg-zinc-800 rounded-xl overflow-hidden shadow-lg">
+        <img class="w-full h-48 object-cover" src="https://i.pravatar.cc/300?img=11" alt="User image">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Bappy Hasan</h3>
+          <p class="text-zinc-400 text-sm">bappy@gmail.com</p>
+          <div class="flex gap-4 mt-4">
+            <a href="#" class="text-blue-400 hover:underline">Edit User</a>
+            <a href="#" class="text-red-400 hover:underline">Delete User</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-zinc-800 rounded-xl overflow-hidden shadow-lg">
+        <img class="w-full h-48 object-cover" src="https://i.pravatar.cc/300?img=12" alt="User image">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">John Doe</h3>
+          <p class="text-zinc-400 text-sm">john@gmail.com</p>
+          <div class="flex gap-4 mt-4">
+            <a href="#" class="text-blue-400 hover:underline">Edit User</a>
+            <a href="#" class="text-red-400 hover:underline">Delete User</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-zinc-800 rounded-xl overflow-hidden shadow-lg">
+        <img class="w-full h-48 object-cover" src="https://i.pravatar.cc/300?img=13" alt="User image">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Sarah Khan</h3>
+          <p class="text-zinc-400 text-sm">sarah@gmail.com</p>
+          <div class="flex gap-4 mt-4">
+            <a href="#" class="text-blue-400 hover:underline">Edit User</a>
+            <a href="#" class="text-red-400 hover:underline">Delete User</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-zinc-800 rounded-xl overflow-hidden shadow-lg">
+        <img class="w-full h-48 object-cover" src="https://i.pravatar.cc/300?img=14" alt="User image">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold">Alex Smith</h3>
+          <p class="text-zinc-400 text-sm">alex@gmail.com</p>
+          <div class="flex gap-4 mt-4">
+            <a href="#" class="text-blue-400 hover:underline">Edit User</a>
+            <a href="#" class="text-red-400 hover:underline">Delete User</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Optional JS -->
+  <script src="/CRUD Operations with EJS/app.js"></script>
+
+</body>
+</html>

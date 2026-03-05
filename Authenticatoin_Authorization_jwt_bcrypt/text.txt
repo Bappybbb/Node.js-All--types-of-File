@@ -1,0 +1,7 @@
+npm i jsonwebtoken bcrypt
+npm init -y
+npm i express
+npm i nodemon
+npm install jsonwebtoken 
+npm install bcrypt
+npm i cookie-parser

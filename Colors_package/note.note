@@ -1,0 +1,2 @@
+for color's we can install package
+>npm i colors, then installed 3 package for color  ,if colors package is not installed then before we can install package.json => npm init -y
